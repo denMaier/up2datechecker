@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/denMaier/up2datechecker/compare/v0.3.1...v0.4.0) (2026-12-17)
+
+
+### Features
+
+* end sessions on OIDC back-channel logout ([#12](https://github.com/denMaier/up2datechecker/issues/12)) ([49ad87c](https://github.com/denMaier/up2datechecker/commit/49ad87c3c92e406e613a879a9d4ee25913c25a94))
+
 ## [0.3.1](https://github.com/denMaier/up2datechecker/compare/v0.3.0...v0.3.1) (2026-12-14)
 
 
