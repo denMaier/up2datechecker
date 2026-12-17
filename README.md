@@ -40,7 +40,7 @@ You need:
 
 - Linux with systemd;
 - a reverse proxy with TLS;
-- an OIDC client whose redirect URI is `https://<your host>/auth/callback`.
+- an OIDC client whose redirect URI is `https://<your host>/auth/callback`. If your provider supports [back-channel logout](https://openid.net/specs/openid-connect-backchannel-1_0.html), set the client's back-channel logout URL to `https://<your host>/auth/backchannel-logout`: signing out at the provider or in another app then signs you out of Up2Date at once. Ended sessions are kept in `ended-sessions.json` in the state directory; if it cannot be read, every session counts as ended.
 
 Run as root:
 
