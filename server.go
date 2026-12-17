@@ -53,6 +53,7 @@ func (s *Server) Routes() http.Handler {
 	mux.HandleFunc("GET /auth/login", s.auth.HandleLogin)
 	mux.HandleFunc("GET /auth/callback", s.auth.HandleCallback)
 	mux.HandleFunc("GET /auth/logout", s.auth.HandleLogout)
+	mux.HandleFunc("POST /auth/backchannel-logout", s.auth.HandleBackchannelLogout)
 
 	// Agents authenticate with their host's bearer token, not a session
 	mux.HandleFunc("POST /api/report", s.report)
